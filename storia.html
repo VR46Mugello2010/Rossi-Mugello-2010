@@ -134,9 +134,9 @@
       <h2>Serve un jolly</h2>
       <p>Al Mugello, la gara di casa, Rossi si presenta con un casco speciale, come da tradizione. Quell'anno sulla calotta c'è una carta: il jolly.</p>
       <figure class="carta">
-        <!-- FOTO: carica casco.jpg su GitHub, poi sostituisci la riga qui sotto con
-             <img src="casco.jpg" alt="Il casco in miniatura del Mugello 2010"> -->
-        <div class="vuota">Qui la foto del casco</div>
+        <!-- La foto e' casco.jpg: se il file manca, resta il riquadro grigio -->
+        <img src="casco.jpg" alt="Il casco in miniatura del Mugello 2010"
+             onerror="this.outerHTML='<div class=vuota>Qui la foto del casco</div>'">
       </figure>
     </section>
 
@@ -176,9 +176,7 @@
   </main>
 
   <footer>
-    <!-- LINK: per cambiarne uno, modifica l'indirizzo dentro href="..." -->
-    <a href="https://www.motogp.com/es/videos/2022/12/28/tales-of-valentino-mugello-2010-the-injury/30559">Guarda il video</a>
-    <a href="https://www.crash.net/motogp/news/160728/1/pics-valentino-rossi-mugello-crash-full-sequence">Guarda le foto della caduta</a>
+    <a href="foto.html">Guarda le foto</a>
     <a href="index.html">Torna all'inizio</a>
     <p>Pagina personale di un appassionato, non ufficiale.</p>
   </footer>
